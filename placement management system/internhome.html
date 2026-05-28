@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Internship Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f); /* gradient background */
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+
+    h1 {
+      margin: 30px 0;
+      color: #222;
+      font-size: 32px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .box {
+      width: 250px;
+      height: 150px;
+      border-radius: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: rgb(19, 17, 17);
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Different colors for each box */
+    .company {
+      background: linear-gradient(135deg, #36d1dc, #5b86e5); /* Blue gradient */
+    }
+
+    .status {
+      background: linear-gradient(135deg, #f7971e, #ffd200); /* Orange/Yellow */
+      color: #222;
+    }
+
+    .feedback {
+      background: linear-gradient(135deg, #11998e, #38ef7d); /* Green gradient */
+    }
+
+    /* Hover effect */
+    .box:hover {
+      transform: scale(1.08);
+      box-shadow: 7px 7px 20px rgba(0,0,0,0.3);
+      opacity: 0.9;
+    }
+
+    .bottom-box {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Internship Home</h1>
+
+  <div class="container">
+    <a href="company_list.html" class="box company">Company List</a>
+    <a href="check_status.php" class="box status">Application Status</a>
+  </div>
+
+  <div class="bottom-box">
+    <a href="feedback.html" class="box feedback">Student Feedback</a>
+  </div>
+
+</body>
+</html>

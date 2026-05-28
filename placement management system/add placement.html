@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Placement</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .btn-group {
+      margin-top: 20px;
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      background-color: #4CAF50;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>ADD PLACEMENT</h2>
+    <form action="add_placement.php" method="POST">
+      <label>Company Name</label>
+      <input type="text" name="company_name" required>
+
+      <label>Job Location</label>
+      <input type="text" name="job_location" required>
+
+      <label>Package</label>
+      <input type="text" name="package" required>
+
+      <label>Eligible Criteria</label>
+      <input type="text" name="Eligible criteria" required>
+
+      <label>Required skills</label>
+      <input type="text" name="Eligible criteria" required>
+
+      <label>Job Description</label>
+      <input type="text" name="orientation" required>
+
+      <label>Date</label>
+      <input type="date" name="date" required>
+
+      <label>Time</label>
+      <input type="time" name="time" required>
+
+      <label>Place</label>
+      <input type="text" name="place" required>
+
+      <label>Eligible Department</label>
+      <input type="text" name="department" required>
+
+      <div class="btn-group">
+        <button type="reset">ADD</button>
+        <button type="submit">SUBMIT</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

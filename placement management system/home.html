@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top Navigation */
+    .topbar {
+      background: #111217;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+    }
+    .topbar .brand {
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .topbar nav a {
+      color: #fff;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+
+    /* Hero Section with full background */
+    .hero{
+       background: url("header.jpg") no-repeat center center;
+      background-size: cover;   /* makes it fit fully */
+      min-height: calc(100vh - 60px);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #000;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      color: #e45749;
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto 30px auto;
+      line-height: 1.6;
+    }
+    .cta {
+      display: inline-block;
+      background: #e45749;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    @media(max-width:768px){
+      .hero h1 { font-size: 28px; }
+      .hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="brand">SRI PARAMAKALYANI COLLEGE<br> ALWARKURICHI</div>
+    <nav>
+      <a href="home.html">HOME</a>
+      <a href="aboutus.html">ABOUT US</a>
+      <a href="admin_login.php">ADMIN</a>
+      <a href="login.html">PLACEMENT STAFF</a>
+      <a href="process_login.php">STUDENT REGISTER</a>
+      <a href="internhome.html">INTERNSHIP</a>
+      <a href="our_placement_record.php">PLACEMENT RECORDS</a>
+      <a href="contactus.html">CONTACT US</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>PLACEMENT MANAGEMENT SYSTEM</h1>
+    <p>
+      We are here to Build your Skills and Career with our Driven Passion and Reality.<br>
+    </p>
+  </section>
+
+</body>
+</html>

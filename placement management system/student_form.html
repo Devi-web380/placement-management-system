@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Information Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    .form-container {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      max-width: 700px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #28a745;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body>
+
+<div class="form-container">
+  <h2>STUDENT INFORMATION</h2>
+  <form action="submit_student.php" method="POST" enctype="multipart/form-data">
+    <label>Name</label><input type="text" name="name" required>
+    <label>Roll No</label><input type="text" name="roll_no" required>
+    <label>Department</label><input type="text" name="department" required>
+    <label>Year</label><input type="text" name="year" required>
+    <label>Mail ID</label><input type="email" name="mail_id" required>
+    <label>Phone No</label><input type="text" name="phone_no" required>
+    <label>DOB</label><input type="date" name="dob" required>
+    <label>Gender</label><input type="text" name="gender" required>
+    <label>Address</label><textarea name="address" rows="2" required></textarea>
+    <label>City</label><input type="text" name="city" required>
+    <label>Nationality</label><input type="text" name="nationality" required>
+    <label>Father Name</label><input type="text" name="father_name" required>
+    <label>Father Ph No</label><input type="text" name="father_phone" required>
+    <label>Mother Name</label><input type="text" name="mother_name" required>
+    <label>Mother Ph No</label><input type="text" name="mother_phone" required>
+    <label>Highschool Name</label><input type="text" name="highschool_name" required>
+    <label>12th Percentage</label><input type="text" name="twelfth_percentage" required>
+    <label>College Name</label><input type="text" name="college_name" required>
+    <label>CGPA</label><input type="text" name="cgpa" required>
+    <label>Year of Graduation</label><input type="text" name="graduation_year" required>
+    <button type="submit">Submit</button>
+  </form>
+</div>
+
+</body>
+</html>
